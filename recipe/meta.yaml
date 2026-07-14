@@ -1,5 +1,5 @@
 {% set name = "dash-seqviz" %}
-{% set version = "0.3.0" %}
+{% set version = "0.4.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/dash_seqviz-{{ version }}.tar.gz
-  sha256: 01179f2d4197ab1451b3f88f604e9c7b80d81fb078ab9327eb1dcc401dd5479c
+  sha256: beff1afb3fc6d2fd1aeb245e752b35fe5ea3d3b838695680179c13aa3600357e
 
 build:
   noarch: python
