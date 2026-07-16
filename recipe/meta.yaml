@@ -27,6 +27,8 @@ requirements:
 test:
   imports:
     - dash_seqviz
+    - dash_seqviz.integrations
+    - dash_seqviz.integrations.mlflow
   commands:
     - pip check
   requires:
