@@ -1,5 +1,5 @@
 {% set name = "dash-seqviz" %}
-{% set version = "0.4.0" %}
+{% set version = "0.5.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/dash_seqviz-{{ version }}.tar.gz
-  sha256: beff1afb3fc6d2fd1aeb245e752b35fe5ea3d3b838695680179c13aa3600357e
+  sha256: 8f5044387c3f7e57215f148d811303705a47ed3a8ade64da8ef83b2aef0bc8ed
 
 build:
   noarch: python
@@ -27,6 +27,8 @@ requirements:
 test:
   imports:
     - dash_seqviz
+    - dash_seqviz.integrations
+    - dash_seqviz.integrations.mlflow
   commands:
     - pip check
   requires:
